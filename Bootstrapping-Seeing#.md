@@ -51,4 +51,47 @@ internal static class Program
     }
 }
 ```
+# Bootstrapping with UWP (Universal Windows Platform)
+The best place for bootstrapping Seeing# in an UWP application is the App.xaml.cs file. Following code-snipped shows when to call the SupportUwp method. Don't forget to include the SeeingSharp.Uwp assembly and include the namespace SeeingSharp.Multimedia.Core. Additionally we have to handle the Suspending and Resuming events of the Application class.
 
+```csharp
+sealed partial class App : Application
+{
+    public App()
+    {
+        this.InitializeComponent();
+
+        this.Suspending += this.OnSuspending;
+        this.Resuming += this.OnResuming;
+    }
+
+    protected override void OnLaunched(LaunchActivatedEventArgs e)
+    {
+        // Initialize graphics
+        GraphicsCore.Loader
+            .SupportUwp()
+            .Load();
+
+        // ...
+    }
+
+    // ...
+
+    private async void OnSuspending(object sender, SuspendingEventArgs e)
+    {
+        var deferral = e.SuspendingOperation.GetDeferral();
+
+        if (GraphicsCore.IsLoaded)
+        {
+            await GraphicsCore.Current.SuspendAsync();
+        }
+
+        deferral.Complete();
+    }
+
+    private void OnResuming(object sender, object e)
+    {
+        GraphicsCore.Current.Resume();
+    }
+}
+```
