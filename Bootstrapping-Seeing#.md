@@ -6,7 +6,14 @@ GraphicsCore.Loader
     .Load();
 ```
 
-The bootstrapping process is designed to be extensible in some ways. It is possible to include support for different UI frameworks as mentioned below. Also other functionality from different assemblies can be attached to the bootstrapping process by calling the appropriate method.
+The bootstrapping process is designed to be extensible in some ways. It is possible to include support for different UI frameworks as mentioned below. Also other functionality from different assemblies can be attached to the bootstrapping process by calling the appropriate method. The following methods are available by default:
+
+|Method                  |Assembly                                          |Description
+|------------------------|:-------------------------------------------------|:-----------------------------------
+|SupportWpf              |SeeingSharp.Wpf or SeeingSharp.WpfCore            |Adds support for WPF
+|SupportWinForms         |SeeingSharp.WinForms or SeeingSharp.WinFormsCore  |Adds support for Win.Forms
+|SupportUwp              |SeeingSharp.Uwp                                   |Adds support for Uwp
+|EnableDirectXDebugMode  |SeeingSharp                                       |Enables native debug mode of DirectX. Be careful with that: Most of consumer hardware is missing the required DirectX debug dlls. Seeing# renders a "Debug-Mode" hint into each view when debug mode is enabled.
 
 # Bootstrapping with WPF support
 The best place for bootstrapping Seeing# in a WPF application is the App.xaml.cs file. Following code-snipped shows when to call the SupportWpf method. Don't forget to include the SeeingSharp.Wpf or SeeingSharp.WpfCore assembly and include the namespace SeeingSharp.Multimedia.Core.
