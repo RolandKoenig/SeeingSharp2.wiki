@@ -33,3 +33,5 @@ The reason behind this is the asynchronous nature of Seeing#. All rendering and 
 
 Note: When you add a Resource with the AddResource method then you have to pass a delegate. This is because this delegate gets invoked per rendering device which want to access this resource.
 
+# Cameras
+In Seeing# you have access to a PerspectiveCamera or an OrthographicCamera. An instance of the PerspectiveCamera type is created by default for each view you create but you are free to change the camera by the Camera property of a view. Seeing# uses the left handed coordinate system.
