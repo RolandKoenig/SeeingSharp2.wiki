@@ -5,7 +5,7 @@ await view.Scene.ManipulateSceneAsync(manipulator =>
 {
     var resGeometry = manipulator.AddResource(
         device => new GeometryResource(new CubeGeometryFactory()));
-    var resMaterial = manipulator.AddSimpleColoredMaterialResource();
+    var resMaterial = manipulator.AddStandardMaterialResource();
 
     var newMesh = manipulator.AddMeshObject(resGeometry, resMaterial);
     newMesh.RotationEuler = new Vector3(0f, EngineMath.RAD_90DEG / 2f, 0f);
@@ -19,14 +19,14 @@ Lets look into the above sample in more detail. In the first two lines we are cr
 ```csharp
 var resGeometry = manipulator.AddResource(
     device => new GeometryResource(new CubeGeometryFactory()));
-var resMaterial = manipulator.AddSimpleColoredMaterialResource();
+var resMaterial = manipulator.AddStandardMaterialResource();
 ```
 Both methods are helper methods and are wrapping the following:
 ```csharp
 var resGeometry = manipulator.AddResource(
     device => new GeometryResource(new CubeGeometryFactory()));
 var resMaterial = manipulator.AddResource(
-    device => new SimpleColoredMaterialResource());
+    device => new StandardMaterialResource());
 ```
 Looks like to be very simple, we create resource objects and are adding them to the scene. But wait.. we are adding factory methods to the scene, not the resource objects themselves. This is because the resource objects will be created per rendering device. On each machine you have at least two different rendering devices: A software device based on [WARP](https://docs.microsoft.com/en-us/windows/win32/direct3darticles/directx-warp) and a true hardware device. You may have additional hardware devices for example when you have a notebook with integrated and dedicated graphics hardware. Or you are using an external graphics card connected to your machine through Thunderbold (this is my case currently when I'am working at home).
 
@@ -45,7 +45,7 @@ Now lets look at what kind of resources we have. All resource types are derived 
 
 ### Materials
 The MaterialResource type is abstract. The following resource types are derived from it:
-* **SimpleColoredMaterialResource**: The most default material type. Use this one if you want to render the Geometry using vertex colors or assigned TextureResource(s)
+* **StandardMaterialResource**: The most default material type. Use this one if you want to render the Geometry using vertex colors or assigned TextureResource(s)
 * **SingleForcedColorMaterialResource**: A more special case. This one forces a given color to be used for each pixel rendered
 
 ### Textures
@@ -60,14 +60,14 @@ Looking back to the definition of resources we have one more thing to mention. L
 var resGeometry = manipulator.AddResource(
     device => new GeometryResource(new CubeGeometryFactory()));
 var resMaterial = manipulator.AddResource(
-    device => new SimpleColoredMaterialResource());
+    device => new StandardMaterialResource());
 ```
 This is equivalent to:
 ```csharp
 NamedOrGenericKey resGeometry = manipulator.AddResource(
     device => new GeometryResource(new CubeGeometryFactory()));
 NamedOrGenericKey resMaterial = manipulator.AddResource(
-    device => new SimpleColoredMaterialResource());
+    device => new StandardMaterialResource());
 ```
 Right, we don't get a resource object back when adding it. Instead, a NamedOrGenericKey is returned. Seeing# uses this structure to reference resources. As the type name says the key itself can be named (a string) or can be generic (see GraphicsCore.GetNextGenericResourceKey). 
 
