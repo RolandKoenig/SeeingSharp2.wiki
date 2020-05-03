@@ -1,29 +1,17 @@
 # SeeingSharp2
-### Screenshots
+### About
 ![alt tag](https://github.com/RolandKoenig/SeeingSharp2/blob/master/_Misc/WikiImages/SeeingSharp_Samples.png)
 
-### Common information
-Seeing# is a 3D/2D rendering library for C# powered by Direct3D. It is meant for desktop applications (Win.Forms, Wpf) or Windows Store Apps.
-The base library is separated into the following projects:
- - SeeingSharp (.Net Standard 2.0)
- - SeeingSharp.Uwp (Universal Windows)
- - SeeingSharp.Wpf (.Net Framework 4.7.1)
- - SeeingSharp.WpfCore (.Net Standard 2.0)
- - SeeingSharp.WinForms (.Net Framework 4.7.1)
- - SeeingSharp.WinFormsCore (.Net Standard 2.0)
- 
-The first one is the core library which contains all logic for 2D/3D-rendering. The others contain classes to integrate SeeingSharp into 
-the particular gui framework. 
- 
-### Features
- - Support .Net Core (.Net Standard 2.0) and the classic .Net Framework
- - Full integration into Windows.Forms, WPF and WinRT
- - Heavy multithreading (all calculations and rendering is done in background threads)
- - Working with multiple graphics devices at once (dynamically configure the target device per view)
- - Working with multiple scenegraphs at once (dynamically configure the current scene per view)
- - Flexible postprocessing mechanism
- - Support for software rendering using WARP technology
- - Integration of Direct2D directly into the 3D render process
- - Build custom 3D models by code
- - Import external 3D models 
- - And much more..
+Seeing# is a 3D/2D rendering library for C# powered by Direct3D. It is meant for desktop applications (Win.Forms, Wpf) or Windows Store Apps
+
+### Quick Links
+ - [Current progress / roadmap](/../../projects/1)
+ - [Sample codes](/../../tree/master/Samples) (you can download compiled samples in the 'releases' tab)
+
+### Nuget
+ - [SeeingSharp2](https://www.nuget.org/packages/SeeingSharp2/)
+ - [SeeingSharp2.AssimpImporter](https://www.nuget.org/packages/SeeingSharp2.AssimpImporter/)
+ - [SeeingSharp2.WinForms](https://www.nuget.org/packages/SeeingSharp2.WinForms/)
+ - [SeeingSharp2.WinFormsCore](https://www.nuget.org/packages/SeeingSharp2.WinFormsCore/)
+ - [SeeingSharp2.Wpf](https://www.nuget.org/packages/SeeingSharp2.Wpf/)
+ - [SeeingSharp2.WpfCore](https://www.nuget.org/packages/SeeingSharp2.WpfCore/)
