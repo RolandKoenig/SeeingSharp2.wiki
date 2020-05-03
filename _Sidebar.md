@@ -7,4 +7,4 @@
 5. [[Configuration of Seeing#]]
 
 **Special topics**
-1. [[WPF Composition Mode]]
+1. [[WPF composition mode]]
