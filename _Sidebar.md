@@ -8,3 +8,4 @@
 
 **Special topics**
 1. [[WPF composition mode]]
+2. [[CPU utilization on software rendering]]
