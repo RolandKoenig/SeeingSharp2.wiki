@@ -7,7 +7,7 @@ First, look at the following screenshot where I am using a hardware device. It i
 ![CPU utilization on hardware rendering](images/CpuUsage_Hardware.png)
 
 ### Software rendering
-Now look at the following screenshot where I am using the software device on the same machine (just a few minutes later). It uses WARP as mentioned above. The CPU utilization is at maximum - holy ****. But... the PC still reacts normaly on user input. So, it is not as evil as it seems on first sight. WARP seems to run on lower thread priority (may... in fact I am no expert to WARP internals)
+Now look at the following screenshot where I am using the software device on the same machine (just a few minutes later). It uses WARP as mentioned above. The CPU utilization is at maximum! But... the PC still reacts normaly on user input. So, it is not as evil as it seems on first sight. WARP seems to run on lower thread priority (may... in fact I am no expert to WARP internals)
 
 ![CPU utilization on software rendering](images/CpuUsage_Software.png)
 
