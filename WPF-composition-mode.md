@@ -4,4 +4,4 @@ When you are using SeeingSharp 2 on WPF, then you may have noticed the Compositi
  - **FallbackOverSoftware**: This is a slower approach which is triggered, when "OverHardware" is not possible. One case is, when you don't have a rendering hardware (-> Software based rendering). Another case is, when SeeingSharp uses another graphics adapter as WPF. There may be some other cases, but I think the mentioned two are the most common ones. But... what happens here exactly? SeeingSharp creates a WriteableBitmap and copies rendering results into it after each frame. Sounds slow and in fact it is (surprisingly faster as one may think). This is the reason why it's called "Fallback" - this mode should be avoided when possible. Nevertheless, there may be cases where this CompositionMode is normal like on virtualized servers without emulated graphics hardware.
  - **None**: No rendering at all - SeeingSharp may not be initialized correctly.
 
-![Screenshot from WpfSampleContainer](https://www.rolandk.de/files/seeingsharp/wiki/WPFCompositionMode.png)
+![Screenshot from WpfSampleContainer](images/WPFCompositionMode.png)
