@@ -1,4 +1,4 @@
-# SeeingSharp2
+## SeeingSharp2
 ### About
 ![alt tag](https://github.com/RolandKoenig/SeeingSharp2/blob/master/_Misc/WikiImages/SeeingSharp_Samples.png)
 

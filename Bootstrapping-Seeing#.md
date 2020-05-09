@@ -1,4 +1,4 @@
-# The bootstrapping process
+## The bootstrapping process
 Before using any rendering functionality from Seeing# you have to invoke the bootstrapping process. Bootstrapping is available through the GraphicsCore.Loader class. Bootstrapping can only happen once. If you invoke the process the second time, then you get an exception. The following code-snipped shows this for the base functionality of Seeing#. 
 
 ```csharp
@@ -16,7 +16,7 @@ The bootstrapping process is designed to be extensible in some ways. It is possi
 |EnableDirectXDebugMode  |SeeingSharp                                       |Enables native debug mode of DirectX. Be careful with that: Most of consumer hardware is missing the required DirectX debug dlls. Seeing# renders a "Debug-Mode" hint into each view when debug mode is enabled.
 |Configure               |SeeingSharp                                       |Allows to change some configuration flags before loading Seeing#
 
-# Bootstrapping with WPF support
+## Bootstrapping with WPF support
 The best place for bootstrapping Seeing# in a WPF application is the App.xaml.cs file. Following code-snipped shows when to call the SupportWpf method. Don't forget to include the SeeingSharp.Wpf or SeeingSharp.WpfCore assembly and include the namespace SeeingSharp.Multimedia.Core.
 
 ```csharp
@@ -33,7 +33,7 @@ public partial class App : Application
 }
 ```
 
-# Bootstrapping with Windows.Forms support
+## Bootstrapping with Windows.Forms support
 The best place for bootstrapping Seeing# in a Windows.Forms application is the Program.cs file. Following code-snipped shows when to call the SupportWinForms method. Don't forget to include the SeeingSharp.WinForms or SeeingSharp.WinFormsCore assembly and include the namespace SeeingSharp.Multimedia.Core.
 
 ```csharp
@@ -52,7 +52,7 @@ internal static class Program
     }
 }
 ```
-# Bootstrapping with UWP (Universal Windows Platform)
+## Bootstrapping with UWP (Universal Windows Platform)
 The best place for bootstrapping Seeing# in an UWP application is the App.xaml.cs file. Following code-snipped shows when to call the SupportUwp method. Don't forget to include the SeeingSharp.Uwp assembly and include the namespace SeeingSharp.Multimedia.Core. Additionally we have to handle the Suspending and Resuming events of the Application class.
 
 ```csharp

@@ -1,4 +1,4 @@
-# Simple sample
+## Simple sample
 As described in the previous article, following snipped can be used to add a simple cube to the scene. To find out more about this sample, then jump back to [Views, Scenes and Cameras](https://github.com/RolandKoenig/SeeingSharp2/wiki/Views,-Scenes-and-Cameras)
 ```csharp
 await view.Scene.ManipulateSceneAsync(manipulator =>
@@ -13,8 +13,8 @@ await view.Scene.ManipulateSceneAsync(manipulator =>
     newMesh.Color = Color4Ex.RedColor;
 });
 ```
-# Resources and Objects
-## Add resources
+## Resources and Objects
+### Add resources
 Lets look into the above sample in more detail. In the first two lines we are creating the needed resources like this:
 ```csharp
 var resGeometry = manipulator.AddResource(
