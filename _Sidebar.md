@@ -5,6 +5,7 @@
 3. [[Filling the Scene with content]]
 4. [[Lightning model]]
 5. [[Configuration of Seeing#]]
+6. [[Handling input]]
 
 **Special topics**
 1. [[WPF composition mode]]
