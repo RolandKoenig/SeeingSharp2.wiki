@@ -5,9 +5,9 @@
 Seeing# is a 3D/2D rendering library for C# powered by Direct3D. It is meant for desktop applications (Win.Forms, Wpf) or Windows Store Apps
 
 ### Quick Links
- - [Current progress / roadmap](../../projects/1)
- - [Sample codes](../../tree/master/Samples) (you can download compiled samples in the 'releases' tab)
- - [Releases](../../releases)
+ - [Current progress / roadmap](../projects/1)
+ - [Sample codes](../tree/master/Samples) (you can download compiled samples in the 'releases' tab)
+ - [Releases](../releases)
 
 ### Nuget
  - [SeeingSharp2](https://www.nuget.org/packages/SeeingSharp2/)
