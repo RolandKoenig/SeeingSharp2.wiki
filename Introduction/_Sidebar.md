@@ -1,7 +1,0 @@
-**Introduction**
-1. [[Bootstrapping Seeing#]]
-2. [[Views, Scenes and Cameras]]
-3. [[Filling the Scene with content]]
-4. [[Lightning model]]
-5. [[Configuration of Seeing#]]
-6. [[Handling input]]
