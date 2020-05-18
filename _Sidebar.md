@@ -6,7 +6,8 @@
 4. [[Lightning model]]
 5. [[Configuration of Seeing#]]
 6. [[Handling input]]
-
+6. [[Toggle object visibility]]
+   
 **Special topics**
 1. [[WPF composition mode]]
 2. [[CPU utilization on software rendering]]
